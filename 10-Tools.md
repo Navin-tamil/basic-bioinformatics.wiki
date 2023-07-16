@@ -11,3 +11,7 @@
 **MCC: MCC (Maximal Clique Centrality)** identifies cliques within the network, which are fully connected subnetworks where each node is connected to every other node in the clique. MCC ranks nodes based on their participation in the largest cliques, indicating their importance in highly connected regions.
 
 **DMNC (Density of Maximum Neighborhood Component) Plus**: This algorithm combines the features of both DMNC and MCC, considering both node density and clique centrality.
+
+**Eccentricity**: Eccentricity refers to the maximum shortest path length between a node and all other nodes in the network. In simpler terms, it measures the longest distance between a node and any other node in the network. Nodes with lower eccentricity values are considered more central and influential in the network. CytoHubba calculates eccentricity as a measure of node centrality.
+
+**Closeness**: Closeness centrality is a measure that quantifies how quickly a node can reach all other nodes in the network. It is calculated by summing up the shortest path lengths from a node to all other nodes and taking the reciprocal. In other words, closeness centrality measures the average shortest path length from a node to all other nodes. Nodes with higher closeness centrality are considered more central and have quicker access to information flow in the network.
